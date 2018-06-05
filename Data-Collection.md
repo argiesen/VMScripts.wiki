@@ -32,7 +32,7 @@ Get-VM | select Name,VMHost,Guest,PowerState,NumCpu,MemoryMB,Version,ToolsVersio
 
 ### List snapshots over 7 days old
 ```
-Get-VM | Get-Snapshot | Where {$_.Created -lt (Get-Date).AddDays(-7)} | Select-Object VM, Name, Created, SizeMB
+Get-VM | Get-Snapshot | Where {$_.Created -lt (Get-Date).AddDays(-7)} | Select-Object VM,Name,SizeMB,Created
 ```
 
 ### Get NTP configuration and host time
